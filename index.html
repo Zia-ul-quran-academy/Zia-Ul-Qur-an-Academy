@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zia Ul Quran Academy - Premium Islamic Education Online</title>
+    <meta name="description" content="Learn Quran, Tajweed, Arabic & Islamic Studies with Hafiz Masood Alam Nadwi. Premium online education for students worldwide." />
+    <meta name="keywords" content="Quran learning, Tajweed, Islamic education, Arabic courses, Online learning" />
+    <meta name="theme-color" content="#0F5C3B" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:title" content="Zia Ul Quran Academy - Learn Quran with Excellence" />
+    <meta property="og:description" content="Master Tajweed, Arabic, and Islamic Studies online with experienced teachers." />
+    <meta property="og:image" content="/assets/og-image.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ziaulquranacademy.com/" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="canonical" href="https://ziaulquranacademy.com/" />
+    <link rel="icon" href="/favicon.ico" />
+
+    <!-- JSON-LD Organization / Local business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Zia Ul Quran Academy",
+      "url": "https://ziaulquranacademy.com/",
+      "logo": "https://ziaulquranacademy.com/assets/logo.png",
+      "sameAs": [
+        "https://youtube.com/@zia-ul-quran-academy-1",
+        "https://www.instagram.com/zia_ul_quran_acadamy"
+      ],
+      "contactPoint": [{
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "telephone": "+91-7353567912",
+        "areaServed": "IN"
+      }]
+    }
+    </script>
+
+    <style>
+        /* Accessible utility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background: #fff;
+        }
+
+        :root {
+            --primary-green: #0F5C3B;
+            --accent-gold: #FFD700;
+            --light-green: #1A8C5E;
+            --bg-light: #F5F9F7;
+            --text-dark: #1A1A1A;
+            --secondary-accent: #00D4FF;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-green) 0%, #0A3D2A 50%, var(--light-green) 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--accent-gold);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--primary-green);
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-gold);
+        }
+
+        .whatsapp-btn-header {
+            background: linear-gradient(135deg, #25D366 0%, #20BA58 100%);
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .whatsapp-btn-header:hover {
+            background: linear-gradient(135deg, #20BA58 0%, #1BA052 100%);
+            transform: scale(1.08);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary-green) 0%, #0A3D2A 25%, var(--light-green) 75%, #1A8C5E 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+            min-height: 550px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: inset 0 -3px 20px rgba(0,0,0,0.1);
+        }
+
+        .hero::before {
+            content: '✨';
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            font-size: 3rem;
+            opacity: 0.3;
+        }
+
+        .hero::after {
+            content: '📖';
+            position: absolute;
+            bottom: 30px;
+            left: 40px;
+            font-size: 3rem;
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            z-index: 10;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent-gold) 0%, #FFC700 100%);
+            color: var(--primary-green);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255, 215, 0, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary-green);
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            background: transparent;
+            color: white;
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .btn-whatsapp:hover {
+            background: #20BA58;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+        }
+
+        .about {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 3rem 2rem;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.2rem;
+            color: var(--primary-green);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+
+        .director-info {
+            background: var(--bg-light);
+            padding: 1.5rem;
+            border-left: 4px solid var(--accent-gold);
+            margin-top: 2rem;
+        }
+
+        .director-info h3 {
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+        }
+
+        .courses {
+            background: var(--bg-light);
+            padding: 4rem 2rem;
+        }
+
+        .courses-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-green);
+            margin-bottom: 3rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .course-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(15, 92, 59, 0.08);
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.320, 1);
+            border-top: 4px solid var(--accent-gold);
+        }
+
+        .course-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 50px rgba(15, 92, 59, 0.2);
+        }
+
+        .course-icon {
+            background: linear-gradient(135deg, var(--primary-green), var(--light-green));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            font-size: 3rem;
+        }
+
+        .course-content {
+            padding: 1.5rem;
+        }
+
+        .course-content h3 {
+            color: var(--primary-green);
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+        }
+
+        .course-content p {
+            color: #666;
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .course-btn {
+            background: var(--accent-gold);
+            color: var(--primary-green);
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        .course-btn:hover {
+            background: var(--primary-green);
+            color: var(--accent-gold);
+        }
+
+        .contact {
+            background: linear-gradient(135deg, var(--primary-green) 0%, #0A3D2A 50%, var(--light-green) 100%);
+            color: white;
+            padding: 4rem 2rem;
+            box-shadow: inset 0 3px 20px rgba(0,0,0,0.1);
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .contact-info h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            font-size: 1.8rem;
+            min-width: 30px;
+        }
+
+        .contact-item p {
+            opacity: 0.9;
+        }
+
+        .contact-form {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: none;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-submit {
+            background: var(--accent-gold);
+            color: var(--primary-green);
+            padding: 1rem;
+            width: 100%;
+            border: none;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-submit:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.4);
+        }
+
+        footer {
+            background: #0D2818;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .footer-links {
+            margin-bottom: 1.5rem;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--accent-gold);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 65px;
+            height: 65px;
+            background: linear-gradient(135deg, #25D366 0%, #20BA58 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            cursor: pointer;
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.5);
+            transition: all 0.3s cubic-bezier(0.23, 1, 0.320, 1);
+            z-index: 999;
+            text-decoration: none;
+            color: white;
+            animation: float-pulse 2.5s ease-in-out infinite;
+            border: 3px solid rgba(255,255,255,0.2);
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.15) translateY(-5px);
+            box-shadow: 0 12px 40px rgba(37, 211, 102, 0.7);
+            animation: none;
+        }
+
+        @keyframes float-pulse {
+            0%, 100% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-10px) scale(1.05); }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .header-container {
+                padding: 0 1rem;
+            }
+
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+            }
+        }
+
+        /* Respect user motion preferences */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a class="sr-only" href="#main" id="skip-link">Skip to content</a>
+
+    <!-- Header & Navigation -->
+    <header role="banner">
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon" aria-hidden="true">📖</div>
+                <span class="site-title">Zia Ul Quran Academy</span>
+            </div>
+            <nav role="navigation" aria-label="Main navigation">
+                <a href="#courses">Courses</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="https://wa.me/917353567912?text=السلام%20عليكم%20%2C%20مجھے%20قرآن%20کی%20تعليم%20کے%20بارے%20میں%20معلومات%20چاہیے" class="whatsapp-btn-header" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp (opens in new tab)" lang="ur">
+                    💬 WhatsApp
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" role="main" aria-labelledby="hero-heading">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-heading" aria-describedby="hero-desc">
+            <div class="hero-content">
+                <h1 id="hero-heading">Learn Quran with Excellence</h1>
+                <p id="hero-desc">Master Tajweed, Arabic, and Islamic Studies with Hafiz Masood Alam Nadwi</p>
+                <div class="cta-buttons" role="group" aria-label="Call to action">
+                    <a href="#contact" class="btn btn-primary">Enroll Now</a>
+                    <a href="https://wa.me/917353567912?text=السلام%20عليكم%20%2C%20مجھے%20قرآن%20کی%20تعليم%20کے%20بارے%20میں%20معلومات%20چاہیے" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer" lang="ur" aria-label="Chat on WhatsApp (opens in new tab)">
+                        📱 Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about" aria-labelledby="about-heading">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 id="about-heading">About Zia Ul Quran Academy</h2>
+                    <p>Welcome to Zia Ul Quran Academy, a premier Islamic educational institution committed to providing world-class Quranic and Islamic education to students globally.</p>
+                    <p>Our academy specializes in:</p>
+                    <ul style="margin: 1rem 0 1rem 2rem; color: #555;">
+                        <li>✓ Tajweed & Quran Recitation</li>
+                        <li>✓ Hifz Program (Memorization)</li>
+                        <li>✓ Arabic Language Mastery</li>
+                        <li>✓ Islamic Studies & Fiqh</li>
+                        <li>✓ English & Urdu Courses</li>
+                    </ul>
+                    <div class="director-info">
+                        <h3>📚 Under the Guidance of</h3>
+                        <p><strong>Hafiz Masood Alam Nadwi</strong></p>
+                        <p>Nadwatul Ulama-trained Islamic Scholar & Educator</p>
+                    </div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="background: linear-gradient(135deg, var(--primary-green), var(--light-green)); color: white; padding: 3rem; border-radius: 15px;">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;" aria-hidden="true">🎓</div>
+                        <h3 style="margin-bottom: 1rem;">Premium Online Education</h3>
+                        <p>Flexible Learning • Experienced Teachers • Certified Courses</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section class="courses" id="courses" aria-labelledby="courses-heading">
+            <div class="courses-container">
+                <h2 class="section-title" id="courses-heading">Our Courses</h2>
+                <div class="courses-grid" role="list">
+                    <article class="course-card" role="listitem" aria-labelledby="c1">
+                        <div class="course-icon" aria-hidden="true">📖</div>
+                        <div class="course-content">
+                            <h3 id="c1">Tajweed & Recitation</h3>
+                            <p>Master the rules of Quran recitation with proper pronunciation and beautiful articulation.</p>
+                            <p style="font-weight: bold; color: var(--primary-green);">₹1500/month</p>
+                            <button type="button" class="course-btn" onclick="redirectWhatsApp('Tajweed course')">Learn More</button>
+                        </div>
+                    </article>
+
+                    <article class="course-card" role="listitem" aria-labelledby="c2">
+                        <div class="course-icon" aria-hidden="true">🎯</div>
+                        <div class="course-content">
+                            <h3 id="c2">Hifz Program</h3>
+                            <p>Comprehensive memorization course with structured guidance and regular assessments.</p>
+                            <p style="font-weight: bold; color: var(--primary-green);">₹1500/month</p>
+                            <button type="button" class="course-btn" onclick="redirectWhatsApp('Hifz program')">Learn More</button>
+                        </div>
+                    </article>
+
+                    <article class="course-card" role="listitem" aria-labelledby="c3">
+                        <div class="course-icon" aria-hidden="true">🌍</div>
+                        <div class="course-content">
+                            <h3 id="c3">Arabic Language</h3>
+                            <p>Learn Arabic from basics to advanced levels with native speaker instruction.</p>
+                            <p style="font-weight: bold; color: var(--primary-green);">₹1500/month</p>
+                            <button type="button" class="course-btn" onclick="redirectWhatsApp('Arabic course')">Learn More</button>
+                        </div>
+                    </article>
+
+                    <article class="course-card" role="listitem" aria-labelledby="c4">
+                        <div class="course-icon" aria-hidden="true">✨</div>
+                        <div class="course-content">
+                            <h3 id="c4">Islamic Studies</h3>
+                            <p>Deep dive into Islamic knowledge including Hadith, Fiqh, and Seerat.</p>
+                            <p style="font-weight: bold; color: var(--primary-green);">₹1500/month</p>
+                            <button type="button" class="course-btn" onclick="redirectWhatsApp('Islamic studies')">Learn More</button>
+                        </div>
+                    </article>
+
+                    <article class="course-card" role="listitem" aria-labelledby="c5">
+                        <div class="course-icon" aria-hidden="true">🎓</div>
+                        <div class="course-content">
+                            <h3 id="c5">English Courses</h3>
+                            <p>Improve English skills with modern curriculum and interactive learning methods.</p>
+                            <p style="font-weight: bold; color: var(--primary-green);">₹1500/month</p>
+                            <button type="button" class="course-btn" onclick="redirectWhatsApp('English course')">Learn More</button>
+                        </div>
+                    </article>
+
+                    <article class="course-card" role="listitem" aria-labelledby="c6">
+                        <div class="course-icon" aria-hidden="true">📝</div>
+                        <div class="course-content">
+                            <h3 id="c6">Urdu Language</h3>
+                            <p>Complete Urdu education from beginner to advanced proficiency levels.</p>
+                            <p style="font-weight: bold; color: var(--primary-green);">₹1500/month</p>
+                            <button type="button" class="course-btn" onclick="redirectWhatsApp('Urdu course')">Learn More</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact" aria-labelledby="contact-heading">
+            <div class="contact-container">
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h2 id="contact-heading">Get in Touch</h2>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">📍</div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Bengena Ati, Nagaon<br>Assam 782003, India</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">📱</div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>
+                                    <a href="https://wa.me/917353567912" style="color: var(--accent-gold);" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp chat" >Click to Chat</a>
+                                    |
+                                    <a href="https://whatsapp.com/channel/0029Vb7RLKfDjiOaF3MRG70Q" style="color: var(--accent-gold);" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp Channel" >Join Channel</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@ziaulquranacademy.com" style="color: var(--accent-gold);" aria-label="Send email to info@ziaulquranacademy.com">info@ziaulquranacademy.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">🕒</div>
+                            <div>
+                                <h4>Hours</h4>
+                                <p>Mon - Sat: 9:00 AM - 8:00 PM<br>Sun: 10:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">🎥</div>
+                            <div>
+                                <h4>Follow Us</h4>
+                                <p>
+                                    <a href="https://youtube.com/@zia-ul-quran-academy-1" style="color: var(--accent-gold);" target="_blank" rel="noopener noreferrer">YouTube</a>
+                                    <a href="https://www.instagram.com/zia_ul_quran_acadamy" style="color: var(--accent-gold);" target="_blank" rel="noopener noreferrer">Instagram</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form" aria-labelledby="contact-form-heading">
+                        <h3 id="contact-form-heading" class="sr-only">Contact form</h3>
+                        <form id="contactForm" onsubmit="handleFormSubmit(event)" novalidate>
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input id="name" type="text" name="name" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input id="email" type="email" name="email" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="course">Course Interest</label>
+                                <input id="course" type="text" name="course" placeholder="e.g., Tajweed, Arabic, etc." />
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                            <button type="submit" class="form-submit">Send Message via WhatsApp</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Donation Section -->
+        <section style="background: linear-gradient(135deg, var(--primary-green) 0%, var(--light-green) 100%); color: white; padding: 4rem 2rem; text-align: center;" aria-labelledby="donate-heading">
+            <div style="max-width: 1200px; margin: 0 auto;">
+                <h2 id="donate-heading" style="font-size: 2.2rem; margin-bottom: 1rem;">🤲 Donate a Quran - Sadaqa Jariya</h2>
+                <p style="font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.95;">
+                    "When a person dies, his deeds come to an end except for three: everlasting charity (Sadaqah Jariah), knowledge which is useful, and a righteous son who prays for him." (Sahih Muslim 1631)
+                </p>
+
+                <div style="background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 15px; margin: 2rem auto; max-width: 600px; backdrop-filter: blur(10px);">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--accent-gold);">💰 Donate to Sponsor a Quran</h3>
+
+                    <div style="background: white; color: var(--primary-green); padding: 1.5rem; border-radius: 10px; margin-bottom: 1.5rem; text-align: left;">
+                        <p style="margin-bottom: 0.8rem;"><strong>📌 Bank Account Details:</strong></p>
+                        <p style="margin: 0.5rem 0;"><strong>Account Name:</strong> Masud Alom</p>
+                        <p style="margin: 0.5rem 0;"><strong>Bank:</strong> State Bank of India</p>
+                        <p style="margin: 0.5rem 0;"><strong>A/C Number:</strong> 41192305188</p>
+                        <p style="margin: 0.5rem 0;"><strong>IFSC Code:</strong> SBIN0040150</p>
+                        <p style="margin: 1rem 0 0 0; font-weight: bold; color: var(--accent-gold); font-size: 1.2rem;">
+                            ₹250/- Per Quran Cost
+                        </p>
+                    </div>
+
+                    <p style="margin-bottom: 1.5rem; opacity: 0.9;">
+                        📱 Contact for Transfer Details
+                    </p>
+
+                    <a href="https://wa.me/917353567912?text=السلام%20عليكم%20%2C%20مجھے%20قرآن%20کا%20donation%20دینا%20ہے" style="background: #25D366; color: white; padding: 1rem 2rem; border-radius: 25px; text-decoration: none; font-weight: 600; display: inline-block; transition: all 0.3s;" target="_blank" rel="noopener noreferrer" aria-label="Donate via WhatsApp (opens in new tab)" lang="ur">
+                        💬 Donate via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="footer-links">
+            <a href="#courses">Courses</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="https://wa.me/917353567912" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a href="https://whatsapp.com/channel/0029Vb7RLKfDjiOaF3MRG70Q" target="_blank" rel="noopener noreferrer">Channel</a>
+        </div>
+        <p>&copy; 2024 Zia Ul Quran Academy. All rights reserved.</p>
+        <p>Spreading Knowledge • Building Faith • Transforming Lives</p>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/917353567912?text=السلام%20عليكم%20%2C%20مجھے%20قرآن%20کی%20تعليم%20کے%20بارے%20میں%20معلومات%20چاہیے" class="whatsapp-float" title="Chat with us on WhatsApp" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp (opens in new tab)" lang="ur">
+        💬
+    </a>
+
+    <script>
+        function redirectWhatsApp(course) {
+            const message = `السلام عليكم، مجھے ${course} کے بارے میں معلومات چاہیے`;
+            const url = `https://wa.me/917353567912?text=${encodeURIComponent(message)}`;
+            // open safely with fallback anchor to ensure noopener/noreferrer for older browsers
+            const a = document.createElement('a');
+            a.href = url;
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+        }
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            const name = document.querySelector('input[name="name"]').value.trim();
+            const email = document.querySelector('input[name="email"]').value.trim();
+            const course = document.querySelector('input[name="course"]').value.trim();
+            const message = document.querySelector('textarea[name="message"]').value.trim();
+
+            if (!name || !email || !message) {
+                alert('Please complete required fields: Name, Email and Message.');
+                return;
+            }
+
+            const whatsappMessage = `السلام عليكم\n\nنام: ${name}\nای میل: ${email}\nکورس میں دلچسپی: ${course}\n\nپیغام:\n${message}`;
+            const waUrl = `https://wa.me/917353567912?text=${encodeURIComponent(whatsappMessage)}`;
+
+            // Try to open WhatsApp, fallback to mailto if blocked
+            try {
+                const a = document.createElement('a');
+                a.href = waUrl;
+                a.target = '_blank';
+                a.rel = 'noopener noreferrer';
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                document.getElementById('contactForm').reset();
+            } catch (err) {
+                // Fallback to email if popups blocked
+                const subject = encodeURIComponent('Contact from website: ' + (course || 'General inquiry'));
+                const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nCourse: ${course}\n\nMessage:\n${message}`);
+                window.location.href = `mailto:info@ziaulquranacademy.com?subject=${subject}&body=${body}`;
+            }
+        }
+
+        // Smooth scrolling for same-page anchors (polite)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                // allow default for skip-link to maintain keyboard focus if user wants it
+                if (this.id === 'skip-link') return;
+                const href = this.getAttribute('href');
+                if (!href || href === '#') return;
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // move focus for accessibility
+                    target.setAttribute('tabindex', '-1');
+                    target.focus({preventScroll: true});
+                    // remove tabindex after focus to avoid tab trap
+                    target.addEventListener('blur', () => target.removeAttribute('tabindex'), { once: true });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
